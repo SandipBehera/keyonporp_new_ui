@@ -156,9 +156,9 @@
     "tower": "On Request",
     "area": "On Request",
     "money": "Price On Request",
-    "img": "assets/keyon_img/property_img/banner.webp",
+    "img": "https://terminus-group.keyonprop.com/line/terminues_line_banner-1500.webp",
     "status": "New Launch",
-    "link": "https://terminus-group.keyonprop.com/line/terminues_line_banner-1500.webp",
+    "link": "https://terminus-group.keyonprop.com/the-line",
     "location_keyword": [
       "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
     ]
@@ -174,9 +174,9 @@
     "tower": "On Request",
     "area": "On Request",
     "money": "Price On Request",
-    "img": "assets/keyon_img/property_img/banner.webp",
+    "img": "https://terminus-group.keyonprop.com/pointe/villa-hero.jpg",
     "status": "New Launch",
-    "link": "https://terminus-group.keyonprop.com/pointe/villa-hero.jpg",
+    "link": "https://terminus-group.keyonprop.com/the-pointe",
     "location_keyword": [
       "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
     ]

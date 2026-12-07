@@ -158,7 +158,7 @@
     "money": "Price On Request",
     "img": "assets/keyon_img/property_img/banner.webp",
     "status": "New Launch",
-    "link": "https://terminus-group.keyonprop.com/the-line",
+    "link": "https://terminus-group.keyonprop.com/line/terminues_line_banner-1500.webp",
     "location_keyword": [
       "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
     ]
@@ -176,9 +176,48 @@
     "money": "Price On Request",
     "img": "assets/keyon_img/property_img/banner.webp",
     "status": "New Launch",
-    "link": "https://terminus-group.keyonprop.com/the-pointe",
+    "link": "https://terminus-group.keyonprop.com/pointe/villa-hero.jpg",
     "location_keyword": [
       "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Amaris",
+    "developed_by": "Kurra Infra",
+    "project_type": "Residential",
+    "location": "Nanakramguda, Financial District",
+    "description": "Ultra-luxury 4 BHK residences, built for quiet luxury. Two G+50 towers on 3.65 acres with private plunge pool residences and an exclusive clubhouse.",
+    "Sizes": "6,228 – 9,495 sq. ft.",
+    "bedroom": "4 BHK",
+    "tower": "2 Tower - G+50 Floors",
+    "area": "3.65 Acres",
+    "money": "Starts From ₹ 7.35 Cr*",
+    "img": "assets/keyon_img/property_img/kurra/amaris_home_card.webp",
+    "status": "Ultra-luxury 4 BHK",
+    "rera": "P02400009940",
+    "link": "https://kurrainfra.keyonprop.com/amaris",
+    "location_keyword": [
+      "Gachibowli,Nanakramguda,Financial Dist,Hyderabad"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Kairos",
+    "developed_by": "Kurra Infra",
+    "project_type": "Residential",
+    "location": "Nanakramguda, Financial District",
+    "description": "A landmark pair of towers built around privacy, space and refined living. Luxurious 4 BHK homes from 4,797 to 5,616 sq ft in the Financial District.",
+    "Sizes": "4,797 – 5,616 sq. ft.",
+    "bedroom": "4 BHK",
+    "tower": "2 Tower - G+48 Floors",
+    "area": "3.25 Acres",
+    "money": "Price On Request",
+    "img": "assets/keyon_img/property_img/kurra/kairos_banner.jpg",
+    "status": "Coming Soon",
+    "link": "https://kurrainfra.keyonprop.com/kairos",
+    "location_keyword": [
+      "Gachibowli,Nanakramguda,Financial Dist,Hyderabad"
     ]
   }
 ]

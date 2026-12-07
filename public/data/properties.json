@@ -144,5 +144,41 @@
     "location_keyword": [
       "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
     ]
+  },
+  {
+    "id": "10",
+    "name": "The Line",
+    "developed_by": "Terminus Group",
+    "project_type": "Residential",
+    "location": "Hyderabad",
+    "description": "The Line by Terminus Group",
+    "bedroom": "On Request",
+    "tower": "On Request",
+    "area": "On Request",
+    "money": "Price On Request",
+    "img": "assets/keyon_img/property_img/banner.webp",
+    "status": "New Launch",
+    "link": "https://terminus-group.keyonprop.com/the-line",
+    "location_keyword": [
+      "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "The Pointe",
+    "developed_by": "Terminus Group",
+    "project_type": "Residential",
+    "location": "Hyderabad",
+    "description": "The Pointe by Terminus Group",
+    "bedroom": "On Request",
+    "tower": "On Request",
+    "area": "On Request",
+    "money": "Price On Request",
+    "img": "assets/keyon_img/property_img/banner.webp",
+    "status": "New Launch",
+    "link": "https://terminus-group.keyonprop.com/the-pointe",
+    "location_keyword": [
+      "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
+    ]
   }
 ]

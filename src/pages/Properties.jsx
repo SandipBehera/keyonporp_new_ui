@@ -80,10 +80,10 @@ export default function PropertiesView() {
                       key={property.id}
                     >
                       <a
-                        href={`/property_details/${property.name.replace(
-                          / /g,
-                          '_'
-                        )}`}
+                        href={
+                          property.link ||
+                          `/property_details/${property.name.replace(/ /g, '_')}`
+                        }
                         key={property.id}
                       >
                         {/* Start Card Property */}

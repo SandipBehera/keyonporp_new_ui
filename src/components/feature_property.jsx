@@ -58,7 +58,7 @@ const FeaturesProperties= (props) => {
                 key={featuresProperty.id}
               >
                 <a
-                  href={`/property_details/${property_name}`}
+                  href={featuresProperty.link || `/property_details/${property_name}`}
                   >
                 <div className="card-body p-0">
                   <div className="g-0 row">

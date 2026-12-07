@@ -47,7 +47,7 @@ const PropertyCarousel = () => {
        <div className="post grid-post" data-aos="fade" data-aos-delay={300} key={property.id}>
          <div className="col-sm-12 col-lg-12 col-xl-12 d-flex" key={property.id}>
            <a
-             href={`/property_details/${property.name.replace(/ /g, '_')}`}
+             href={property.link || `/property_details/${property.name.replace(/ /g, '_')}`}
              key={property.id}
            >
              {/* Start Card Property */}

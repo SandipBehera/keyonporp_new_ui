@@ -41,7 +41,10 @@ const NearByProperty = ({ data }) => {
             key={property.id}
           >
             <a
-              href={`/property_details/${property.name.replace(/ /g, "_")}`}
+              href={
+                property.link ||
+                `/property_details/${property.name.replace(/ /g, "_")}`
+              }
             >
             <div className="card-body p-0">
               <div className="g-0 row">

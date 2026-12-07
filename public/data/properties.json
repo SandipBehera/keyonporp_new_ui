@@ -150,17 +150,19 @@
     "name": "The Line",
     "developed_by": "Terminus Group",
     "project_type": "Residential",
-    "location": "Hyderabad",
-    "description": "The Line by Terminus Group",
-    "bedroom": "On Request",
-    "tower": "On Request",
-    "area": "On Request",
+    "location": "Kokapet, Narsingi, Hyderabad",
+    "description": "Live where the city is headed next. Two slender towers rise 33 floors above Kokapet, designed so every home catches light, air and the skyline, within a private, gated community.",
+    "Sizes": "2 BHK: 1,200 – 1,275 sq. ft. | 3 BHK: 1,350 – 1,650 sq. ft.",
+    "bedroom": "2 & 3 BHK Flats",
+    "tower": "2 Tower - 33 Floors",
+    "area": "5.58 Acres",
     "money": "Price On Request",
-    "img": "https://terminus-group.keyonprop.com/line/terminues_line_banner-1500.webp",
-    "status": "New Launch",
+    "img": "assets/keyon_img/property_img/terminus/the_line_banner.webp",
+    "status": "High-rise Residences",
+    "rera": "P02400007119",
     "link": "https://terminus-group.keyonprop.com/the-line",
     "location_keyword": [
-      "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
+      "Gachibowli,Kokapet,Narsingi,Neopolis,Financial Dist,Hyderabad"
     ]
   },
   {
@@ -168,17 +170,19 @@
     "name": "The Pointe",
     "developed_by": "Terminus Group",
     "project_type": "Residential",
-    "location": "Hyderabad",
-    "description": "The Pointe by Terminus Group",
-    "bedroom": "On Request",
-    "tower": "On Request",
-    "area": "On Request",
+    "location": "Gollor, Hyderabad",
+    "description": "Journey to perfection. 192 luxury villas around fifteen parks, with a central promenade running from the clubhouse at the entrance through the community.",
+    "Sizes": "4,000 – 6,900 sq. ft.",
+    "bedroom": "Luxury Villas",
+    "tower": "192 Villas",
+    "area": "37 Acres",
     "money": "Price On Request",
-    "img": "https://terminus-group.keyonprop.com/pointe/villa-hero.jpg",
-    "status": "New Launch",
+    "img": "assets/keyon_img/property_img/terminus/the_pointe_villa_hero.jpg",
+    "status": "Luxury Villas",
+    "rera": "P02400006721",
     "link": "https://terminus-group.keyonprop.com/the-pointe",
     "location_keyword": [
-      "Gachibowli,Kokapet,Neopolis,Financial Dist,Hyderabad"
+      "Gollor,Hyderabad"
     ]
   },
   {
